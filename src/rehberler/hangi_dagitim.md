@@ -28,7 +28,7 @@ Anti-cheat sistemi Linux'u destekleyen oyunlara göz atmak için: [Are We Anti-C
 
 ### PikaOS
 
-[PikaOS](https://wiki.pika-os.com), Debian Sid tabanını kullanıp oyun/performans odaklı olarak özel derlenmiş paketler ve özel bir Linux çekirdeği kullanan bir dağıtımdır. GNOME, KDE, Hyperland, Niri ve Cosmic masaüstü ortamlarını destekler. Masaüstü ortamları yeni kullanıcıların kolay kullanımı için özelleştirilmiş şekilde gelir. Kurulum sonrasındaki yönlendirmeleriyle yeni Linux kullanıcılarının ihtiyaç duyacağı multimedya kodekleri, oyun paketleri, ihtiyaç duyulabilecek programlar gibi temel unsurları hızlıca kurmayı sağlar. Diğer oyun ve performans odaklı dağıtımlara nazaran daha stabil paketler tercih eder. NVIDIA kullanıcıları için özel ISO kurulum imajlarına sahiptir.
+[PikaOS](https://wiki.pika-os.com), Debian Sid tabanını kullanıp oyun/performans odaklı olarak özel derlenmiş paketler ve özel bir Linux çekirdeği kullanan bir dağıtımdır. GNOME, KDE, Hyprland, Niri ve Cosmic masaüstü ortamlarını destekler. Masaüstü ortamları yeni kullanıcıların kolay kullanımı için özelleştirilmiş şekilde gelir. Kurulum sonrasındaki yönlendirmeleriyle yeni Linux kullanıcılarının ihtiyaç duyacağı multimedya kodekleri, oyun paketleri, ihtiyaç duyulabilecek programlar gibi temel unsurları hızlıca kurmayı sağlar. Diğer oyun ve performans odaklı dağıtımlara nazaran daha stabil paketler tercih eder. NVIDIA kullanıcıları için özel ISO kurulum imajlarına sahiptir.
 
 !!! note
 
