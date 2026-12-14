@@ -132,6 +132,10 @@ CachyOS, hem grafiksel hem de komut satırı tabanlı yükleyicilerle birlikte g
 
 [Manjaro](https://manjaro.org/), Arch Linux tabanlı, kullanıcı dostu ve erişilebilir bir Linux dağıtımıdır. Rolling release modeliyle güncel yazılımlar sunarken, Arch’ın karmaşıklığını azaltmak için grafiksel kurulum araçları ve önceden yapılandırılmış masaüstü ortamları sağlar. Manjaro, geniş donanım desteği ve kapsamlı sürücü paketleriyle özellikle yeni başlayanlar ve günlük kullanım için dağıtım arayan kullanıcılar arasında popülerdir. KDE Plasma, XFCE ve GNOME gibi çeşitli masaüstü seçenekleri mevcuttur.
 
+### Omarchy
+
+[Omarchy](https://omarchy.org/), Ruby on Rails'in yaratıcısı David Heinemeier Hansson (DHH) tarafından geliştirilen, Arch Linux tabanlı ve Hyprland pencere yöneticisiyle gelen bir dağıtımdır. Adını Japonca "omakase" (şefin seçimi) kavramından alır: uygulamalar, temalar ve sistem ayarları önceden seçilmiş ve birbiriyle uyumlu şekilde yapılandırılmış olarak gelir. Neredeyse her şey klavye kısayollarıyla yönetilir ve öncelikli hedef kitlesi yazılım geliştiricilerdir. Menüden seçilebilen çok sayıda hazır temaya sahiptir; tema değiştirildiğinde terminalden masaüstü arka planına kadar bütün sistem yeni temaya uyum sağlar. NVIDIA sürücüleri kurulum esnasında otomatik olarak yapılandırılır.
+
 ## Hafif ve stabil bir dağıtım arıyorum
 
 ### Linux Mint
