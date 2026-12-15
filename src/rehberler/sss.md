@@ -1,4 +1,4 @@
-# Sıkça Sorular Sorular
+# Sıkça Sorulan Sorular
 
 ## Windows'tan Linux'a geçmeli miyim?
 
