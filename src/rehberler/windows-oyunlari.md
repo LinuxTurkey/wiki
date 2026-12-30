@@ -26,7 +26,9 @@ En sorunsuz deneyim için ProtonGE veya Proton-CachyOS versiyonları önerilir. 
 
 Windows ortamını taklit eden herhangi bir klasördür. Sizin bir şey yapmanıza gerek olmaz, otomatik olarak proton bu klasörü doldurur. Oyunla ilgili ayarlar da bu klasör altında depolanır. Her oyun için ayrı prefix oluşturmak kararlılık açısından daha iyi olsa bile oyunlar biriktikçe sistemde gereksiz disk alanı kaplayabilir. Bu yüzden boş bir prefix klasörü oluşturup bütün oyunları oraya yönlendirmekte fayda var. Örneğin ~/Belgeler/prefix gibi bir klasör oluşturup oyun yöneticisinde her oyun için bu klasörü gösterebilirsiniz.
 
-Steam oyunları ~/.local/share/Steam/steamapps/compatdata klasörü altında farklı oyunların steamid'si ile oluşturulan prefix'ler vardır. Oyunla ilgili kayıt dosyalarına erişmeye çalışırken burayı kullanabilirsiniz.
+Steam, Proton ile çalışan her oyun için ayrı bir prefix oluşturur. Bu prefix, oyunun kurulu olduğu Steam kütüphanesinde `steamapps/compatdata/<AppID>/pfx` klasöründedir. Varsayılan kütüphanede tam yol genellikle `~/.local/share/Steam/steamapps/compatdata/<AppID>/pfx` olur; oyunu [başka bir diske](https://linuxturkey.github.io/wiki/rehberler/steam-depolama-surucusu.html) kurduysanız o diskteki kütüphaneye bakın. AppID, oyunun mağaza sayfasının adresindeki sayıdır. Steam'e sonradan eklediğiniz Steam dışı oyunlarda ise klasörün adı Steam'in verdiği uzun bir sayıdır.
+
+Oyunun kayıt dosyalarına erişmeye çalışırken burayı kullanabilirsiniz. Windows'taki kullanıcı klasörünün karşılığı `pfx/drive_c/users/steamuser` klasörüdür. Bir Windows kayıt yolunu Linux'taki karşılığına çevirmek için [Proton yol dönüştürücüyü](https://steamvaults.org/tools/proton-path-converter) (İngilizce) kullanabilirsiniz.
 
 Oyunu Windows ortamını taklit ediyor diye prefix'in içine kurmak zorunda değilsiniz. İstediğiniz bir konuma kurabilirsiniz. Oyun yöneticisinden zaten .exe dosyasını seçeceksiniz.
 
